@@ -812,6 +812,9 @@ video {
 .bg-slate-900\/85 {
   background-color: rgb(15 23 42 / 0.85);
 }
+.bg-slate-900\/70 {
+  background-color: rgb(15 23 42 / 0.7);
+}
 .bg-\[url\(\'\/hero-bg\.jpg\'\)\] {
   background-image: url('/hero-bg.jpg');
 }
@@ -1008,6 +1011,9 @@ video {
 }
 .opacity-40 {
   opacity: 0.4;
+}
+.opacity-50 {
+  opacity: 0.5;
 }
 .mix-blend-overlay {
   mix-blend-mode: overlay;
