@@ -3,8 +3,12 @@ import Link from "next/link";
 
 export default function Footer() {
   return (
-    <footer className="bg-slate-900 text-white pt-16 pb-8 px-4 md:px-8 border-t border-slate-800" id="contact">
-      <div className="container mx-auto">
+    <footer className="relative text-white pt-16 pb-8 px-4 md:px-8 border-t border-slate-800 overflow-hidden" id="contact">
+      {/* Background Image */}
+      <div className="absolute inset-0 bg-cover bg-center opacity-40" style={{ backgroundImage: "url('/footer-bg.jpg')" }}></div>
+      <div className="absolute inset-0 bg-slate-900/85"></div>
+      
+      <div className="container mx-auto relative z-10">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           
           {/* Brand Info */}

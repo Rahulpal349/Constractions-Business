@@ -809,6 +809,9 @@ video {
   --tw-bg-opacity: 1;
   background-color: rgb(250 204 21 / var(--tw-bg-opacity, 1));
 }
+.bg-slate-900\/85 {
+  background-color: rgb(15 23 42 / 0.85);
+}
 .bg-\[url\(\'\/hero-bg\.jpg\'\)\] {
   background-image: url('/hero-bg.jpg');
 }
