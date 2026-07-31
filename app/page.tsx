@@ -9,8 +9,8 @@ export default function Home() {
       {/* HERO SECTION */}
       <section className="relative w-full h-[600px] md:h-[800px] bg-slate-900 overflow-hidden flex items-center">
         {/* Background Overlay */}
-        <div className="absolute inset-0 bg-[url('/hero-bg.jpg')] bg-cover bg-center opacity-30 mix-blend-overlay"></div>
-        <div className="absolute inset-0 bg-gradient-to-r from-slate-900 to-transparent"></div>
+        <div className="absolute inset-0 bg-cover bg-center opacity-40" style={{ backgroundImage: "url('/hero-bg.jpg')" }}></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-slate-900 via-slate-900/80 to-transparent"></div>
         
         <div className="container mx-auto px-4 md:px-8 relative z-10">
           <motion.div 
