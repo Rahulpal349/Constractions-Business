@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { HardHat, Building2, Wrench, PenTool, CheckCircle, Clock, IndianRupee, MapPin, Phone, Mail } from "lucide-react";
+import { HardHat, Building2, Wrench, PenTool, CheckCircle, Clock, IndianRupee } from "lucide-react";
 
 export default function Home() {
   return (
