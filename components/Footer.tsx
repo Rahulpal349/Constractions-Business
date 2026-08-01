@@ -37,10 +37,17 @@ export default function Footer() {
           <div>
             <h3 className="text-yellow-400 font-bold uppercase tracking-wider mb-6 text-sm">Quick Links</h3>
             <ul className="space-y-3">
-              {['Home', 'About Us', 'Services', 'Projects', 'Gallery', 'Contact Us'].map((link) => (
-                <li key={link}>
-                  <Link href="#" className="text-gray-400 hover:text-white hover:pl-2 transition-all text-sm">
-                    {link}
+              {[
+                { name: 'Home', href: '/' },
+                { name: 'About Us', href: '/about' },
+                { name: 'Services', href: '/#services' },
+                { name: 'Projects', href: '/#projects' },
+                { name: 'Gallery', href: '/#gallery' },
+                { name: 'Contact Us', href: '/#contact' }
+              ].map((link) => (
+                <li key={link.name}>
+                  <Link href={link.href} className="text-gray-400 hover:text-white hover:pl-2 transition-all text-sm">
+                    {link.name}
                   </Link>
                 </li>
               ))}

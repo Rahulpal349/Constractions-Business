@@ -9,11 +9,11 @@ export default function Navbar() {
 
   const links = [
     { name: "HOME", href: "/" },
-    { name: "ABOUT US", href: "#about" },
-    { name: "SERVICES", href: "#services" },
-    { name: "PROJECTS", href: "#projects" },
-    { name: "GALLERY", href: "#gallery" },
-    { name: "CONTACT US", href: "#contact" },
+    { name: "ABOUT US", href: "/about" },
+    { name: "SERVICES", href: "/#services" },
+    { name: "PROJECTS", href: "/#projects" },
+    { name: "GALLERY", href: "/#gallery" },
+    { name: "CONTACT US", href: "/#contact" },
   ];
 
   return (

@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { HardHat, Building2, Wrench, PenTool, CheckCircle, Clock, IndianRupee } from "lucide-react";
+import { HardHat, Building2, Wrench, PenTool, CheckCircle, Clock, IndianRupee, User, Phone, Mail, FileText, Send, Lock, ShieldCheck, Award, Users } from "lucide-react";
 
 export default function Home() {
   return (
@@ -32,17 +32,17 @@ export default function Home() {
                 OUR SERVICES
                 <span className="text-xl">→</span>
               </button>
-              <button className="border border-white hover:bg-white hover:text-slate-900 text-white font-bold py-3 px-8 rounded flex items-center gap-2 transition-colors">
+              <a href="#quote" className="border border-white hover:bg-white hover:text-slate-900 text-white font-bold py-3 px-8 rounded flex items-center gap-2 transition-colors">
                 GET A QUOTE
                 <PenTool size={18} />
-              </button>
+              </a>>
             </div>
           </motion.div>
         </div>
       </section>
 
       {/* SERVICES OVERVIEW */}
-      <section className="w-full relative z-20 -mt-16 mb-20 px-4 md:px-8">
+      <section id="services" className="w-full relative z-20 -mt-16 mb-20 px-4 md:px-8">
         <div className="container mx-auto">
           <div className="bg-white rounded-xl shadow-xl p-4 md:p-8 flex flex-wrap justify-between gap-6 md:gap-0 divide-y md:divide-y-0 md:divide-x divide-gray-200">
             {[
@@ -67,7 +67,7 @@ export default function Home() {
       </section>
 
       {/* ABOUT US SECTION */}
-      <section className="w-full py-16 px-4 md:px-8 bg-gray-50">
+      <section id="about" className="w-full py-16 px-4 md:px-8 bg-gray-50">
         <div className="container mx-auto flex flex-col lg:flex-row gap-12 items-center">
           <div className="flex-1 relative">
             <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=2075&auto=format&fit=crop" alt="Modern House" className="rounded-xl shadow-lg w-full h-[400px] object-cover" />
@@ -156,7 +156,7 @@ export default function Home() {
       </section>
 
       {/* OUR PROJECTS */}
-      <section className="w-full py-16 px-4 md:px-8 bg-gray-50">
+      <section id="projects" className="w-full py-16 px-4 md:px-8 bg-gray-50">
         <div className="container mx-auto text-center">
           <div className="flex items-center justify-center gap-2 mb-12">
             <div className="w-12 h-1 bg-yellow-400"></div>
@@ -192,6 +192,132 @@ export default function Home() {
           <button className="bg-yellow-400 hover:bg-yellow-500 text-slate-900 font-bold py-3 px-8 rounded transition-colors uppercase text-sm tracking-wider">
             View All Projects
           </button>
+        </div>
+      </section>
+
+      {/* GALLERY SECTION */}
+      <section id="gallery" className="w-full py-16 px-4 md:px-8">
+        <div className="container mx-auto text-center">
+          <div className="flex items-center justify-center gap-2 mb-12">
+            <div className="w-12 h-1 bg-yellow-400"></div>
+            <h2 className="text-3xl font-bold text-slate-900 uppercase">Our Gallery</h2>
+            <div className="w-12 h-1 bg-yellow-400"></div>
+          </div>
+          
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+            <img src="https://images.unsplash.com/photo-1541888081622-19e075027581?q=80&w=2070&auto=format&fit=crop" alt="Construction Site" className="w-full h-48 md:h-64 object-cover rounded-xl shadow-md hover:scale-105 transition-transform duration-500 cursor-pointer" />
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1931&auto=format&fit=crop" alt="Architecture" className="w-full h-48 md:h-64 object-cover rounded-xl shadow-md hover:scale-105 transition-transform duration-500 cursor-pointer" />
+            <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=1974&auto=format&fit=crop" alt="Welding" className="w-full h-48 md:h-64 object-cover rounded-xl shadow-md hover:scale-105 transition-transform duration-500 cursor-pointer" />
+            <img src="https://images.unsplash.com/photo-1504307651254-35680f356f58?q=80&w=2070&auto=format&fit=crop" alt="Cranes" className="w-full h-48 md:h-64 object-cover rounded-xl shadow-md hover:scale-105 transition-transform duration-500 cursor-pointer" />
+            <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?q=80&w=2069&auto=format&fit=crop" alt="Tools" className="w-full h-48 md:h-64 object-cover rounded-xl shadow-md hover:scale-105 transition-transform duration-500 cursor-pointer hidden md:block" />
+            <img src="https://images.unsplash.com/photo-1590486803833-1c5dc8ddd4c8?q=80&w=1974&auto=format&fit=crop" alt="Blueprint" className="w-full h-48 md:h-64 object-cover rounded-xl shadow-md hover:scale-105 transition-transform duration-500 cursor-pointer hidden md:block" />
+            <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?q=80&w=2070&auto=format&fit=crop" alt="Skyscraper" className="w-full h-48 md:h-64 object-cover rounded-xl shadow-md hover:scale-105 transition-transform duration-500 cursor-pointer hidden lg:block" />
+            <img src="https://images.unsplash.com/photo-1531834685032-c90021b32d02?q=80&w=1999&auto=format&fit=crop" alt="Excavator" className="w-full h-48 md:h-64 object-cover rounded-xl shadow-md hover:scale-105 transition-transform duration-500 cursor-pointer hidden lg:block" />
+          </div>
+        </div>
+      </section>
+
+      {/* GET A QUOTE */}
+      <section id="quote" className="w-full relative bg-slate-900">
+        <div className="flex flex-col lg:flex-row w-full min-h-[600px]">
+          {/* Left Side: Background & Info */}
+          <div className="relative w-full lg:w-1/2 p-8 md:p-16 flex flex-col justify-center text-white overflow-hidden">
+            <div className="absolute inset-0 bg-cover bg-center opacity-40" style={{ backgroundImage: "url('https://images.unsplash.com/photo-1541888081622-19e075027581?q=80&w=2070&auto=format&fit=crop')" }}></div>
+            <div className="absolute inset-0 bg-gradient-to-r from-slate-900/90 to-slate-900/50"></div>
+            
+            <div className="relative z-10 max-w-lg">
+              <div className="flex items-center gap-2 mb-4">
+                <div className="w-8 h-1 bg-yellow-400"></div>
+                <span className="text-yellow-400 font-bold uppercase tracking-wider text-sm">LET'S BUILD SOMETHING GREAT</span>
+              </div>
+              <h2 className="text-5xl md:text-7xl font-extrabold uppercase mb-6 leading-tight tracking-tight">GET A QUOTE</h2>
+              <p className="text-gray-300 text-lg mb-16 leading-relaxed">
+                Have a project in mind? Share your requirements with us and we'll get back to you with the best solution and quotation.
+              </p>
+
+              <div className="grid grid-cols-3 gap-4 border-t border-white/20 pt-8 mt-auto">
+                <div className="flex flex-col items-center text-center gap-2">
+                  <div className="text-yellow-400"><ShieldCheck size={32} /></div>
+                  <span className="text-sm font-bold text-gray-200">100% Trusted<br/>Company</span>
+                </div>
+                <div className="flex flex-col items-center text-center gap-2 border-l border-white/20">
+                  <div className="text-yellow-400"><Award size={32} /></div>
+                  <span className="text-sm font-bold text-gray-200">Quality<br/>Work</span>
+                </div>
+                <div className="flex flex-col items-center text-center gap-2 border-l border-white/20">
+                  <div className="text-yellow-400"><Users size={32} /></div>
+                  <span className="text-sm font-bold text-gray-200">On-Time<br/>Delivery</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Right Side: Form */}
+          <div className="w-full lg:w-1/2 bg-gray-100 p-8 md:p-16 flex items-center justify-center">
+            <div className="w-full max-w-xl bg-white p-8 md:p-10 rounded-xl shadow-xl">
+              <form className="space-y-6">
+                <div>
+                  <label className="block text-sm font-bold text-slate-800 mb-2">Your Name <span className="text-red-500">*</span></label>
+                  <div className="relative">
+                    <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-gray-400">
+                      <User size={18} />
+                    </div>
+                    <input type="text" placeholder="Enter your full name" className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-yellow-400 focus:border-transparent text-gray-700" />
+                  </div>
+                </div>
+
+                <div>
+                  <label className="block text-sm font-bold text-slate-800 mb-2">Phone Number <span className="text-red-500">*</span></label>
+                  <div className="relative">
+                    <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-gray-400">
+                      <Phone size={18} />
+                    </div>
+                    <input type="tel" placeholder="Enter your phone number" className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-yellow-400 focus:border-transparent text-gray-700" />
+                  </div>
+                </div>
+
+                <div>
+                  <label className="block text-sm font-bold text-slate-800 mb-2">Email Address <span className="text-red-500">*</span></label>
+                  <div className="relative">
+                    <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-gray-400">
+                      <Mail size={18} />
+                    </div>
+                    <input type="email" placeholder="Enter your email address" className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-yellow-400 focus:border-transparent text-gray-700" />
+                  </div>
+                </div>
+
+                <div>
+                  <label className="block text-sm font-bold text-slate-800 mb-2">Subject <span className="text-red-500">*</span></label>
+                  <div className="relative">
+                    <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-gray-400">
+                      <FileText size={18} />
+                    </div>
+                    <input type="text" placeholder="Enter the subject" className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-yellow-400 focus:border-transparent text-gray-700" />
+                  </div>
+                </div>
+
+                <div>
+                  <label className="block text-sm font-bold text-slate-800 mb-2">Project Description <span className="text-red-500">*</span></label>
+                  <div className="relative">
+                    <div className="absolute top-3 left-0 pl-3 pointer-events-none text-gray-400">
+                      <PenTool size={18} />
+                    </div>
+                    <textarea rows={4} placeholder="Describe your project details..." className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-yellow-400 focus:border-transparent text-gray-700 resize-none"></textarea>
+                  </div>
+                </div>
+
+                <button type="submit" className="w-full bg-[#f6b300] hover:bg-yellow-500 text-slate-900 font-bold py-4 px-6 rounded-md flex justify-center items-center gap-2 transition-colors mt-2">
+                  <Send size={18} />
+                  SEND QUOTE REQUEST
+                </button>
+                
+                <div className="flex items-center justify-center gap-2 text-sm text-gray-500 mt-4 pt-2">
+                  <Lock size={14} />
+                  <span>Your information is safe with us.</span>
+                </div>
+              </form>
+            </div>
+          </div>
         </div>
       </section>
     </div>
